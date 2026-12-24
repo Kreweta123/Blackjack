@@ -1,0 +1,5 @@
+4 tablice z kazdym kolrem wenatrz zdjecie karty a przed nim nazwa np 1,2,A,K,Q,J
+losowanie kart 
+nauczenie sie zasad blackjack...
+losowanie kart wedlug 3 przyciskow 
+dobeirasz do poki chcesz albo do poki nioe bendzie wiecej niz 21 
